@@ -58,6 +58,9 @@ export default function HomePage() {
               </a>
             </li>
             <li>
+              <Link href="/cv">CV</Link>
+            </li>
+            <li>
               <a
                 href="https://scholar.google.se/citations?hl=es&pli=1&user=bwM4wj0AAAAJ"
                 target="_blank"
