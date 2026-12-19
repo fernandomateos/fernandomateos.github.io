@@ -3,7 +3,7 @@ title: "Fernando Mateos-González, PhD"
 subtitle: "Conservation ecologist · Data analyst · Educator"
 ---
 
-[fernandomateos.com](https://fernandomateos.com) · [fernando@bioblogia.net](mailto:fernando@bioblogia.net) · [LinkedIn](https://linkedin.com/in/fernandomateosgonzalez) · [ORCID](https://orcid.org/0000-0001-6765-8761) · [Google Scholar](https://scholar.google.com/citations?user=bwM4wj0AAAAJ) · [GitHub](https://github.com/fernandomateos)
+Spain and Vancouver, Canada · [fernandomateos.com](https://fernandomateos.com) · [fernando@bioblogia.net](mailto:fernando@bioblogia.net) · [LinkedIn](https://linkedin.com/in/fernandomateosgonzalez) · [ORCID](https://orcid.org/0000-0001-6765-8761) · [Google Scholar](https://scholar.google.com/citations?user=bwM4wj0AAAAJ) · [GitHub](https://github.com/fernandomateos)
 
 *Updated December 2026.*
 

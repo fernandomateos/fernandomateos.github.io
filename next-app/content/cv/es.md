@@ -3,7 +3,7 @@ title: "Fernando Mateos-González"
 subtitle: "Ecólogo de la conservación · Análisis de datos · Docencia"
 ---
 
-[fernandomateos.com](https://fernandomateos.com) · [fernando@bioblogia.net](mailto:fernando@bioblogia.net) · [LinkedIn](https://linkedin.com/in/fernandomateosgonzalez) · [ORCID](https://orcid.org/0000-0001-6765-8761) · [Google Scholar](https://scholar.google.com/citations?user=bwM4wj0AAAAJ) · [GitHub](https://github.com/fernandomateos)
+España y Vancouver (Canadá) · [fernandomateos.com](https://fernandomateos.com) · [fernando@bioblogia.net](mailto:fernando@bioblogia.net) · [LinkedIn](https://linkedin.com/in/fernandomateosgonzalez) · [ORCID](https://orcid.org/0000-0001-6765-8761) · [Google Scholar](https://scholar.google.com/citations?user=bwM4wj0AAAAJ) · [GitHub](https://github.com/fernandomateos)
 
 *Actualizado en diciembre de 2026.*
 
