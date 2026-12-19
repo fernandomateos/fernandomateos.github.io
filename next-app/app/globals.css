@@ -509,3 +509,43 @@ body.is-preload #footer {
   }
 }
 
+
+/* CV page (/cv and /es/cv) */
+#main article.cv {
+  margin: 2rem 0 3rem;
+}
+
+article.cv h2 {
+  margin: 2.25rem 0 0.75rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  border-bottom: solid 2px var(--article-border);
+  padding-bottom: 0.4rem;
+  color: var(--article-text);
+}
+
+article.cv h2:first-of-type {
+  margin-top: 1.5rem;
+}
+
+article.cv p,
+article.cv li {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+article.cv p {
+  margin-bottom: 0.9rem;
+}
+
+article.cv ol li + li,
+article.cv ul li + li {
+  margin-top: 0.35rem;
+}
+
+@media screen and (max-width: 736px) {
+  #main article.cv {
+    padding: 2rem 1.5rem 1.5rem;
+  }
+}
