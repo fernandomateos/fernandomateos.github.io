@@ -16,6 +16,10 @@
 
 - [About (English)](https://fernandomateos.com/)
 - [Sobre mí (español)](https://fernandomateos.com/es)
+- [Data analysis consulting, with examples (English)](https://fernandomateos.com/consulting/data-analysis)
+- [Biodiversity consulting, with examples (English)](https://fernandomateos.com/consulting/biodiversity)
+- [Consultoría en análisis de datos, con ejemplos (español)](https://fernandomateos.com/es/consultoria/analisis-de-datos)
+- [Consultoría en biodiversidad, con ejemplos (español)](https://fernandomateos.com/es/consultoria/biodiversidad)
 - [Bioblogia.net: who is behind it](https://www.bioblogia.net/p/fernando-mateos-gonzalez.html)
 - [BioBecas, grants for biologists](https://becas.bioblogia.net/)
 - [Google Scholar](https://scholar.google.se/citations?user=bwM4wj0AAAAJ)

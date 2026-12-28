@@ -77,6 +77,12 @@ fernandomateos.github.io/
 | `/es/blog/[slug]` | Post individual ES | — |
 | `/te-ayudo` | Mentoring page EN | ❌ oculta |
 | `/es/te-ayudo` | Página ¿Te ayudo? ES | ❌ oculta |
+| `/consulting` | Entrada a consultoría EN (textos de todas en `lib/consulting.ts`) | ✅ |
+| `/consulting/data-analysis` | Consultoría de datos y ejemplos EN | desde `/consulting` |
+| `/consulting/biodiversity` | Consultoría de biodiversidad y ejemplos EN | desde `/consulting` |
+| `/es/consultoria` | Entrada a consultoría ES | ✅ |
+| `/es/consultoria/analisis-de-datos` | Consultoría de datos y ejemplos ES | desde `/es/consultoria` |
+| `/es/consultoria/biodiversidad` | Consultoría de biodiversidad y ejemplos ES | desde `/es/consultoria` |
 
 ## Hoja de ruta
 1. **Inmediato:** Commitear cambios pendientes → deploy a Vercel → cambiar DNS

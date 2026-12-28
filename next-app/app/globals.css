@@ -509,3 +509,299 @@ body.is-preload #footer {
   }
 }
 
+
+/* Consulting pages */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#main article.consulting {
+  margin-top: 2rem;
+}
+
+.consulting h2.major {
+  width: auto;
+}
+
+.consulting h2.major:not(:first-child) {
+  margin-top: 3.5rem;
+}
+
+.consulting-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0;
+}
+
+article a.consulting-option:not(.button) {
+  display: block;
+  padding: 1.5rem;
+  border: 1px solid var(--article-border);
+  border-radius: 8px;
+  color: var(--article-text);
+  text-decoration: none;
+  line-height: 1.6;
+}
+
+article a.consulting-option:not(.button):hover,
+article a.consulting-option:not(.button):focus-visible {
+  border-color: var(--article-link);
+  color: var(--article-text);
+}
+
+.consulting-option strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.35rem;
+  color: var(--article-link);
+}
+
+article ul.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 0.25rem 3rem;
+  line-height: 1.6;
+}
+
+.case {
+  padding: 2.25rem 0;
+  border-top: 1px solid var(--article-border);
+}
+
+article .case h3 {
+  margin: 0 0 0.75rem;
+  line-height: 1.35;
+}
+
+article .case-figure {
+  line-height: 1.4;
+}
+
+.case-figure strong {
+  font-size: 2.1rem;
+  font-weight: 600;
+  margin-right: 0.35rem;
+}
+
+.case dl {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: 0.75rem 1.25rem;
+  margin: 0 0 1.25rem;
+  line-height: 1.7;
+}
+
+.case dt {
+  font-weight: 600;
+}
+
+.case dd {
+  margin: 0;
+}
+
+article ul.case-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+.case-more {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--article-border);
+}
+
+.consulting ol {
+  line-height: 1.6;
+}
+
+.case-chart {
+  margin: 2rem 0 1.5rem;
+  max-width: 44rem;
+  font-size: 0.9rem;
+}
+
+.case-chart figcaption {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.chart-grid,
+.chart-row {
+  display: grid;
+  grid-template-columns: 13rem 1fr;
+}
+
+.chart-row,
+.chart-x-name {
+  grid-column: 1 / -1;
+}
+
+.chart-axis-name {
+  color: var(--article-text-muted);
+}
+
+.chart-top {
+  position: relative;
+}
+
+.chart-reference-label {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  color: var(--article-text-muted);
+}
+
+.chart-label {
+  padding: 0.4rem 0;
+  line-height: 1.35;
+}
+
+.chart-value {
+  display: block;
+  color: var(--article-text-muted);
+}
+
+.chart-value strong {
+  color: var(--article-text);
+}
+
+.chart-track {
+  position: relative;
+}
+
+.chart-track i {
+  position: absolute;
+}
+
+.chart-gridline,
+.chart-reference {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #e6e6e6;
+}
+
+.chart-track .chart-reference {
+  background: #777;
+}
+
+.chart-interval {
+  top: calc(50% - 1px);
+  height: 2px;
+  background: var(--article-link);
+}
+
+.chart-point {
+  top: 50%;
+  width: 0.85rem;
+  height: 0.85rem;
+  border: 2px solid var(--article-bg);
+  border-radius: 50%;
+  background: var(--article-link);
+  transform: translate(-50%, -50%);
+}
+
+.chart-ticks {
+  grid-column: 2;
+  position: relative;
+  height: 1.75rem;
+  color: var(--article-text-muted);
+}
+
+.chart-ticks span {
+  position: absolute;
+  top: 0.25rem;
+  transform: translateX(-50%);
+}
+
+.chart-x-name {
+  padding-left: 13rem;
+}
+
+.case-map {
+  max-width: 32rem;
+}
+
+.case-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+article .map-legend {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.map-steps {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.35rem;
+}
+
+.map-steps span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.map-steps i {
+  width: 1rem;
+  height: 1rem;
+}
+
+article .case-note {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--article-text-muted);
+  margin: 0.75rem 0 0;
+}
+
+@media (max-width: 768px) {
+  .case dl {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .case dd {
+    margin-bottom: 0.75rem;
+  }
+
+  .chart-grid,
+  .chart-row {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-top,
+  .chart-ticks {
+    grid-column: 1;
+  }
+
+  .chart-top {
+    height: 1.5rem;
+  }
+
+  .chart-track {
+    height: 1.5rem;
+  }
+
+  .chart-value {
+    display: inline;
+    margin-left: 0.5rem;
+  }
+
+  .chart-x-name {
+    padding-left: 0;
+  }
+}

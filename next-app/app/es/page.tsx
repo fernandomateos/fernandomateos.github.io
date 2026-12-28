@@ -60,6 +60,9 @@ export default function HomePageEs() {
               </a>
             </li>
             <li>
+              <Link href="/es/consultoria">Consultoría</Link>
+            </li>
+            <li>
               <Link href="/">English</Link>
             </li>
           </ul>

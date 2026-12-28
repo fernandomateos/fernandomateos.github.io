@@ -21,6 +21,8 @@ export const personJsonLd = {
     'Behavioural ecology',
     'Biodiversity',
     'Species distribution modelling',
+    'Ecological data analysis',
+    'Biodiversity consulting',
     'R',
     'Science communication',
     'Biology careers',

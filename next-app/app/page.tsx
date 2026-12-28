@@ -67,6 +67,9 @@ export default function HomePage() {
               </a>
             </li>
             <li>
+              <Link href="/consulting">Consulting</Link>
+            </li>
+            <li>
               <Link href="/es">Español</Link>
             </li>
           </ul>
